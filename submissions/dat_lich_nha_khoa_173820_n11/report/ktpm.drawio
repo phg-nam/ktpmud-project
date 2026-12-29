@@ -1,5 +1,6 @@
-<mxfile host="app.diagrams.net" pages="15">
-  <diagram name="V4 · 01. Phân cấp chức năng" id="ngocdieu-v4-1">
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net" pages="16">
+  <diagram name="1. Phân cấp chức năng" id="ngocdieu-v4-1">
     <mxGraphModel dx="1958" dy="739" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="760" math="0" shadow="0">
       <root>
         <mxCell id="0"/>
@@ -373,7 +374,7 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="V4 · 02. Use Case tổng quát" id="ngocdieu-v4-2">
+  <diagram name="2. Use Case tổng quát" id="ngocdieu-v4-2">
     <mxGraphModel pageWidth="1130" pageHeight="1110" grid="1" gridSize="10" page="1" math="0" shadow="0">
       <root>
         <mxCell id="0"/>
@@ -621,7 +622,7 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="V4 · 03. DFD mức 0 · Ngữ cảnh hệ thống" id="ngocdieu-v4-3">
+  <diagram name="3. DFD mức 0 · Ngữ cảnh hệ thống" id="ngocdieu-v4-3">
     <mxGraphModel pageWidth="1240" pageHeight="570" grid="1" gridSize="10" page="1" math="0" shadow="0">
       <root>
         <mxCell id="0"/>
@@ -711,7 +712,7 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="V4 · 04. DFD mức 1 · Luồng dữ liệu" id="ngocdieu-v4-4">
+  <diagram name="4. DFD mức 1 · Luồng dữ liệu" id="ngocdieu-v4-4">
     <mxGraphModel pageWidth="1220" pageHeight="1380" grid="1" gridSize="10" page="1" math="0" shadow="0">
       <root>
         <mxCell id="0"/>
@@ -1034,7 +1035,7 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="V4 · 05. C4 cấp 1 · Ngữ cảnh hệ thống" id="ngocdieu-v4-5">
+  <diagram name="5. C4 cấp 1 · Ngữ cảnh hệ thống" id="ngocdieu-v4-5">
     <mxGraphModel pageWidth="1300" pageHeight="590" grid="1" gridSize="10" page="1" math="0" shadow="0">
       <root>
         <mxCell id="0"/>
@@ -1087,7 +1088,7 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="V4 · 06. C4 cấp 2 · Cấu trúc ứng dụng" id="ngocdieu-v4-6">
+  <diagram name="6. C4 cấp 2 · Cấu trúc ứng dụng" id="ngocdieu-v4-6">
     <mxGraphModel pageWidth="1450" pageHeight="1090" grid="1" gridSize="10" page="1" math="0" shadow="0">
       <root>
         <mxCell id="0"/>
@@ -1289,7 +1290,7 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="V4 · 07. Thiết kế cơ sở dữ liệu · SQL 1–9" id="ngocdieu-v4-7">
+  <diagram name="7. Thiết kế cơ sở dữ liệu · SQL 1–9" id="ngocdieu-v4-7">
     <mxGraphModel pageWidth="1560" pageHeight="1040" grid="1" gridSize="10" page="1" math="0" shadow="0">
       <root>
         <mxCell id="0"/>
@@ -1672,7 +1673,7 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="V4 · 08. Vòng đời lịch hẹn" id="ngocdieu-v4-8">
+  <diagram name="8. Vòng đời lịch hẹn" id="ngocdieu-v4-8">
     <mxGraphModel pageWidth="1320" pageHeight="800" grid="1" gridSize="10" page="1" math="0" shadow="0">
       <root>
         <mxCell id="0"/>
@@ -1813,7 +1814,7 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="V4 · 09. Giữ chỗ và ngăn trùng tài khoản" id="ngocdieu-v4-9">
+  <diagram name="9. Giữ chỗ và ngăn trùng tài khoản" id="ngocdieu-v4-9">
     <mxGraphModel pageWidth="1280" pageHeight="1296" grid="1" gridSize="10" page="1" math="0" shadow="0">
       <root>
         <mxCell id="0"/>
@@ -2025,7 +2026,7 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="V4 · 10. Đăng ký, đăng nhập và tự xóa tài khoản" id="ngocdieu-v4-10">
+  <diagram name="10. Đăng ký, đăng nhập và tự xóa tài khoản" id="ngocdieu-v4-10">
     <mxGraphModel pageWidth="1280" pageHeight="1748" grid="1" gridSize="10" page="1" math="0" shadow="0">
       <root>
         <mxCell id="0"/>
@@ -2294,7 +2295,7 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="V4 · 11. Đặt, xem, sửa và hủy lịch" id="ngocdieu-v4-11">
+  <diagram name="11. Đặt, xem, sửa và hủy lịch" id="ngocdieu-v4-11">
     <mxGraphModel pageWidth="1280" pageHeight="1498" grid="1" gridSize="10" page="1" math="0" shadow="0">
       <root>
         <mxCell id="0"/>
@@ -2533,7 +2534,7 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="V4 · 12. Điều phối lịch và quản lý tài khoản" id="ngocdieu-v4-12">
+  <diagram name="12. Điều phối lịch và quản lý tài khoản" id="ngocdieu-v4-12">
     <mxGraphModel pageWidth="1280" pageHeight="2131" grid="1" gridSize="10" page="1" math="0" shadow="0">
       <root>
         <mxCell id="0"/>
@@ -2883,7 +2884,7 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="V4 · 13. Điểm, hạng thành viên và voucher" id="ngocdieu-v4-13">
+  <diagram name="13. Điểm, hạng thành viên và voucher" id="ngocdieu-v4-13">
     <mxGraphModel pageWidth="1280" pageHeight="1096" grid="1" gridSize="10" page="1" math="0" shadow="0">
       <root>
         <mxCell id="0"/>
@@ -3071,7 +3072,7 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="V4 · 14. Thông báo lịch hẹn · US06" id="ngocdieu-v4-14">
+  <diagram name="14. Thông báo lịch hẹn · US06" id="ngocdieu-v4-14">
     <mxGraphModel pageWidth="1280" pageHeight="1312" grid="1" gridSize="10" page="1" math="0" shadow="0">
       <root>
         <mxCell id="0"/>
@@ -3283,7 +3284,7 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="V4 · 15. Bản tin 07:30 và nhắc trước 15 phút" id="ngocdieu-v4-15">
+  <diagram name="15. Bản tin 07:30 và nhắc trước 15 phút" id="ngocdieu-v4-15">
     <mxGraphModel pageWidth="1280" pageHeight="1349" grid="1" gridSize="10" page="1" math="0" shadow="0">
       <root>
         <mxCell id="0"/>
@@ -3489,4 +3490,4 @@
       </root>
     </mxGraphModel>
   </diagram>
-</mxfile>
+<diagram name="16. C4 cấp 3 · Thành phần React PWA" id="n11-c4-react"><mxGraphModel pageWidth="1080" pageHeight="930" grid="1" gridSize="10" page="1" arrows="1" connect="1"><root><mxCell id="0"/><mxCell id="1" parent="0"/><mxCell id="boundary" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=22;fillColor=#ffffff;strokeColor=#64748b;strokeWidth=2;dashed=1;arcSize=2;verticalAlign=top;spacingTop=9;" vertex="1" value="&lt;b&gt;Ứng dụng React PWA  •  Thành phần trong trình duyệt&lt;/b&gt;&lt;br&gt;"><mxGeometry x="10" y="10" width="1060" height="716" as="geometry"/></mxCell><mxCell id="shell" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=22;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;" vertex="1" value="&lt;b&gt;App.jsx và Layout.jsx&lt;/b&gt;&lt;br&gt;Điều hướng, hiển thị trang và thanh đầu trang"><mxGeometry x="40" y="65" width="1000" height="92" as="geometry"/></mxCell><mxCell id="book" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=22;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;" vertex="1" value="&lt;b&gt;Booking.jsx&lt;/b&gt;&lt;br&gt;Nhập thông tin&lt;br&gt;và gửi yêu cầu"><mxGeometry x="40" y="220" width="300" height="115" as="geometry"/></mxCell><mxCell id="slots" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=22;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" vertex="1" value="&lt;b&gt;TimeSlots.jsx, slots.js&lt;/b&gt;&lt;br&gt;Kiểm tra giờ trống&lt;br&gt;và lý do khóa"><mxGeometry x="40" y="403" width="300" height="115" as="geometry"/></mxCell><mxCell id="shell-book" parent="1" style="exitX=0.15;exitY=1;exitPerimeter=0;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=20;fontFamily=Times New Roman;endArrow=block;strokeWidth=2;strokeColor=#3b4957;labelBackgroundColor=#ffffff;" edge="1" source="shell" target="book" value="Mở đặt lịch"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="book-slots" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=20;fontFamily=Times New Roman;endArrow=block;strokeWidth=2;strokeColor=#3b4957;labelBackgroundColor=#ffffff;" edge="1" source="book" target="slots" value="Chọn ngày"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="member" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=22;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;" vertex="1" value="&lt;b&gt;Member.jsx&lt;/b&gt;&lt;br&gt;Hiển thị lịch cá nhân&lt;br&gt;theo phiên đăng nhập"><mxGeometry x="390" y="220" width="300" height="115" as="geometry"/></mxCell><mxCell id="admin" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=22;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" vertex="1" value="&lt;b&gt;AdminPanel.jsx&lt;/b&gt;&lt;br&gt;Duyệt, hủy và xử lý&lt;br&gt;lịch theo quyền"><mxGeometry x="390" y="403" width="300" height="115" as="geometry"/></mxCell><mxCell id="shell-member" parent="1" style="exitX=0.5;exitY=1;exitPerimeter=0;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=20;fontFamily=Times New Roman;endArrow=block;strokeWidth=2;strokeColor=#3b4957;labelBackgroundColor=#ffffff;" edge="1" source="shell" target="member" value="Mở tài khoản"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="member-admin" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=20;fontFamily=Times New Roman;endArrow=block;strokeWidth=2;strokeColor=#3b4957;labelBackgroundColor=#ffffff;" edge="1" source="member" target="admin" value="Nếu là nhân sự"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="header" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=22;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;" vertex="1" value="&lt;b&gt;Header.jsx&lt;/b&gt;&lt;br&gt;Nhận diện phiên&lt;br&gt;và mở hộp thông báo"><mxGeometry x="740" y="220" width="300" height="115" as="geometry"/></mxCell><mxCell id="bell" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=22;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" vertex="1" value="&lt;b&gt;NotificationBell.jsx&lt;/b&gt;&lt;br&gt;Đọc tin cá nhân&lt;br&gt;và đánh dấu đã xem"><mxGeometry x="740" y="403" width="300" height="115" as="geometry"/></mxCell><mxCell id="shell-header" parent="1" style="exitX=0.85;exitY=1;exitPerimeter=0;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=20;fontFamily=Times New Roman;endArrow=block;strokeWidth=2;strokeColor=#3b4957;labelBackgroundColor=#ffffff;" edge="1" source="shell" target="header" value="Nạp đầu trang"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="header-bell" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=20;fontFamily=Times New Roman;endArrow=block;strokeWidth=2;strokeColor=#3b4957;labelBackgroundColor=#ffffff;" edge="1" source="header" target="bell" value="Có hồ sơ"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="sdk" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=22;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;" vertex="1" value="&lt;b&gt;lib/supabase.js  •  Supabase JS&lt;/b&gt;&lt;br&gt;Dùng chung phiên và kết nối để gửi yêu cầu dữ liệu hoặc gọi RPC"><mxGeometry x="40" y="590" width="1000" height="102" as="geometry"/></mxCell><mxCell id="slots-sdk" parent="1" style="entryX=0.15;entryY=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=20;fontFamily=Times New Roman;endArrow=block;strokeWidth=2;strokeColor=#3b4957;labelBackgroundColor=#ffffff;" edge="1" source="slots" target="sdk" value="Đọc giờ"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="admin-sdk" parent="1" style="entryX=0.5;entryY=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=20;fontFamily=Times New Roman;endArrow=block;strokeWidth=2;strokeColor=#3b4957;labelBackgroundColor=#ffffff;" edge="1" source="admin" target="sdk" value="Gọi RPC"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="bell-sdk" parent="1" style="entryX=0.85;entryY=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=20;fontFamily=Times New Roman;endArrow=block;strokeWidth=2;strokeColor=#3b4957;labelBackgroundColor=#ffffff;" edge="1" source="bell" target="sdk" value="Đọc và cập nhật tin"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="back" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=22;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" value="&lt;b&gt;Supabase  •  Dịch vụ bên ngoài trình duyệt&lt;/b&gt;&lt;br&gt;Auth xác thực phiên. PostgreSQL kiểm tra quyền và giới hạn chỗ."><mxGeometry x="135" y="807" width="810" height="103" as="geometry"/></mxCell><mxCell id="sdk-back" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=20;fontFamily=Times New Roman;endArrow=block;strokeWidth=2;strokeColor=#3b4957;labelBackgroundColor=#ffffff;" edge="1" source="sdk" target="back" value="HTTPS  •  Auth và Data API"><mxGeometry relative="1" as="geometry"/></mxCell></root></mxGraphModel></diagram></mxfile>

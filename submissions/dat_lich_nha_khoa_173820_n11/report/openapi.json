@@ -22,6 +22,28 @@
         "scheme": "bearer",
         "bearerFormat": "JWT"
       }
+    },
+    "schemas": {
+      "DataApiError": {
+        "type": "object",
+        "properties": {
+          "message": {
+            "type": "string"
+          },
+          "code": {
+            "type": "string"
+          },
+          "details": {
+            "type": "string",
+            "nullable": true
+          },
+          "hint": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "description": "Lỗi lớp Data API. code là mã SQL/PostgREST, message có thể là mã nghiệp vụ hoặc thông báo. Không áp dụng cho Edge Functions."
+      }
     }
   },
   "paths": {
@@ -98,19 +120,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "properties": {
-                    "message": {
-                      "type": "string"
-                    },
-                    "code": {
-                      "type": "string"
-                    }
-                  }
-                },
-                "example": {
-                  "message": "invalid input syntax for type date",
-                  "code": "22007"
+                  "$ref": "#/components/schemas/DataApiError"
                 }
               }
             }
@@ -203,15 +213,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "properties": {
-                    "message": {
-                      "type": "string"
-                    },
-                    "code": {
-                      "type": "string"
-                    }
-                  }
+                  "$ref": "#/components/schemas/DataApiError"
                 },
                 "example": {
                   "message": "SLOT_FULL",
@@ -272,19 +274,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "properties": {
-                    "message": {
-                      "type": "string"
-                    },
-                    "code": {
-                      "type": "string"
-                    }
-                  }
-                },
-                "example": {
-                  "message": "Lịch không còn chờ xác nhận",
-                  "code": "P0001"
+                  "$ref": "#/components/schemas/DataApiError"
                 }
               }
             }
@@ -367,19 +357,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "properties": {
-                    "message": {
-                      "type": "string"
-                    },
-                    "code": {
-                      "type": "string"
-                    }
-                  }
-                },
-                "example": {
-                  "message": "SLOT_FULL",
-                  "code": "P0001"
+                  "$ref": "#/components/schemas/DataApiError"
                 }
               }
             }
@@ -436,19 +414,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "properties": {
-                    "message": {
-                      "type": "string"
-                    },
-                    "code": {
-                      "type": "string"
-                    }
-                  }
-                },
-                "example": {
-                  "message": "Lịch không còn hủy được",
-                  "code": "P0001"
+                  "$ref": "#/components/schemas/DataApiError"
                 }
               }
             }
@@ -513,19 +479,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "properties": {
-                    "message": {
-                      "type": "string"
-                    },
-                    "code": {
-                      "type": "string"
-                    }
-                  }
-                },
-                "example": {
-                  "message": "Vui lòng nhập lý do hủy từ 1 đến 500 ký tự",
-                  "code": "P0001"
+                  "$ref": "#/components/schemas/DataApiError"
                 }
               }
             }
@@ -614,19 +568,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "properties": {
-                    "message": {
-                      "type": "string"
-                    },
-                    "code": {
-                      "type": "string"
-                    }
-                  }
-                },
-                "example": {
-                  "message": "Lịch đã thay đổi. Vui lòng tải lại danh sách.",
-                  "code": "P0001"
+                  "$ref": "#/components/schemas/DataApiError"
                 }
               }
             }
@@ -696,19 +638,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "properties": {
-                    "message": {
-                      "type": "string"
-                    },
-                    "code": {
-                      "type": "string"
-                    }
-                  }
-                },
-                "example": {
-                  "message": "Chưa đủ 25 phút sau giờ hẹn hoặc lịch đã thay đổi. Vui lòng tải lại.",
-                  "code": "P0001"
+                  "$ref": "#/components/schemas/DataApiError"
                 }
               }
             }

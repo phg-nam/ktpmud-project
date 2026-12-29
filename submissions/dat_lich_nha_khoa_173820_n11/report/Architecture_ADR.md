@@ -1,10 +1,12 @@
 # Thiết kế, dữ liệu và tái lập bằng chứng
 
-[15 sơ đồ chỉnh sửa được](ktpm.drawio) · [Thiết kế trong báo cáo](Bao_Cao_Cuoi_Ky.pdf) · [OpenAPI](openapi.json)
+[16 sơ đồ chỉnh sửa được](ktpm.drawio) · [Thiết kế trong báo cáo](Bao_Cao_Cuoi_Ky.pdf) · [OpenAPI](openapi.json)
 
-Tab 01–04 mô tả chức năng, Use Case và DFD. Tab 05–06 mô tả C4. Tab 07 là ERD đến Phase 9. Tab 08–09 mô tả trạng thái và xử lý cạnh tranh. Tab 10–15 là trình tự các luồng nghiệp vụ.
+Tab 1–4 mô tả chức năng, Use Case và DFD. Tab 5–6 mô tả C4 mức 1–2. Tab 16 phân rã React PWA. Tab 7 là ERD đến Phase 9. Tab 8–9 mô tả trạng thái và xử lý cạnh tranh. Tab 10–15 là trình tự các luồng nghiệp vụ.
 
 ## Quyết định thiết kế
+
+Đối chiếu [phương án, hệ quả và phép đo](Kiem_chung.md#kien-truc).
 
 | Mã | Quyết định và căn cứ | Hệ quả cần quản lý |
 | --- | --- | --- |

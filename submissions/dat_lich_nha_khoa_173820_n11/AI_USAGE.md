@@ -34,3 +34,15 @@ Bản khai ngày 19/12/2026, bổ sung ngày 20/12/2026, do 173820_n11_tv2 tổn
 - **173820_n11_tv3 – FE** chịu trách nhiệm về giao diện, xử lý lỗi, minh chứng trình duyệt, slide và kịch bản trình diễn.
 
 Mỗi thành viên chịu trách nhiệm giải thích phần việc của mình và dẫn chứng bằng tài liệu, mã hoặc kết quả kiểm tra tương ứng. Phân công rà soát bản cuối được ghi riêng với người phụ trách từng công việc ở tuần 13.
+
+## Bổ sung ngày 29/12/2026
+
+OpenAI Codex hỗ trợ biên tập tài liệu, đối chiếu mẫu khảo sát, tạo tab C4 mức 3 và viết trình chạy thử tách biệt. Đầu vào gồm tiêu chí công bố, mã và tài liệu dự án. Không đưa thông tin đăng nhập vào gói công khai. Mốc mã khi kiểm thử [d6c6b75](https://github.com/phg-nam/ktpmud-project/commit/d6c6b750e2d1b18e9f833e3023edc36f8594d4f8), [bản phản biện](https://github.com/phg-nam/ktpmud-project/blob/061a37647390c7a8e9afd46dbba80fa6821e05a6/submissions/dat_lich_nha_khoa_173820_n11/PHAN_BIEN.md), [PR #65](https://github.com/fossbk-spec/ktpmud-project/pull/65). Các tệp kiểm chứng mới được chuẩn bị sau hai mốc này. Lịch sử Git xác nhận nội dung từng mốc, không xác định được tỷ lệ mã do AI tạo.
+
+| Vấn đề phát hiện khi dùng AI | Cách đối chiếu và sửa |
+|---|---|
+| Trình chạy đầu tiên chờ pg_ctl quá thời gian trên Windows vì luồng xuất bị giữ. | Tách đầu ra pg_ctl. Chạy lại [bộ SQL](report/evidence_0501/database.txt), 11/11 nhóm qua, kiểm tra đóng máy chủ tạm. |
+| Lần gọi Deno với đầu ra chuyển hướng gặp lỗi handle trên Windows. | Kiểm tra mã thoát thay vì lấy số dòng “ok”. [Nhật ký thành công](report/evidence_0501/deno.txt) có mã 0 và 4/4 ca. Chỉ tính coverage của 2 tệp. |
+| Liên kết theo nhánh chưa phản ánh bản chưa đẩy, còn liên kết cố định không tự cập nhật. | Mở liên kết cố định trong phiên sạch và đối chiếu tab 1, 16 với XML. Giữ liên kết tới tệp trên nhánh để tra cứu sau khi cập nhật. |
+
+Chỉ số trên kiểm tra đầu ra của từng công cụ và luồng nghiệp vụ. Không suy diễn độ chính xác chung của mô hình. Các quyết định về quy trình và quyền phải được nhóm xác nhận trước khi nộp.
