@@ -1,0 +1,24 @@
+Local 2026-12-29T18:49:04+07:00
+Source d6c6b750e2d1b18e9f833e3023edc36f8594d4f8
+node ../report/check.mjs
+Exit 0
+✔ Manifest trỏ đến các biểu tượng PNG có kích thước khớp (2.8678ms)
+✔ Push thông báo tối giản và chỉ mở đúng tài khoản cùng tên miền (3.9934ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 166.4601
+PASS POST /rest/v1/rpc/appointment_slot_blocks request keys p_date,p_edit_id expected mock response 200
+PASS POST /rest/v1/appointments request keys user_id,name,phone,service,appt_date,appt_time,note expected mock response 201
+PASS POST /rest/v1/rpc/confirm_appointment request keys aid expected mock response 204
+PASS POST /rest/v1/rpc/edit_appointment request keys aid,p_service,p_date,p_time,p_note expected mock response 204
+PASS POST /rest/v1/rpc/cancel_appointment request keys aid expected mock response 204
+PASS POST /rest/v1/rpc/staff_cancel_appointment request keys aid,p_reason expected mock response 204
+PASS POST /rest/v1/rpc/admin_reschedule_appointment request keys aid,p_date,p_time,expected_date,expected_time,expected_status expected mock response 204
+PASS POST /rest/v1/rpc/mark_appointment_no_show request keys aid,expected_date,expected_time expected mock response 204
+8/8 request contracts; mock responses, no real HTTP server
+PASS: PWA and API contract (mocked transport).
